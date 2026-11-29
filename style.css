@@ -232,6 +232,13 @@ img {
     text-align: center;
 }
 
+.exhibitions h1 {
+    padding: 0 2rem;
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.9rem, 3vw, 2.5rem);
+    text-align: center;
+}
+
 .exhibition-grid {
     display: grid;
     grid-template-columns: 1fr;
