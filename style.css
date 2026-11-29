@@ -78,6 +78,11 @@ body {
     text-decoration: underline solid white;
 }
 
+.free-entry-btn:hover {
+    color: #FFAA00;
+    text-decoration: underline solid #FFAA00;
+}
+
 .orange-btn:hover {
     background-color: darkorange;
 }
@@ -96,6 +101,7 @@ body {
     width: 100%;
     background-color: white;
     padding: 1rem 2rem;
+    border-bottom: 1px solid #19017B;
 }
 
 .nav-rectangle.is-open {
@@ -266,16 +272,25 @@ img {
 /* #endregion */
 
 /* #region GUIDED TOURS */
-.guided-tours {
+.info-paragraphs {
     background-color: white;
     padding: 2rem;
     max-width: 50rem;
     margin: 0 auto 2rem;
 }
 
-.guided-tours h2 {
+.info-paragraphs h1 {
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.9rem, 3vw, 2.5rem);
+}
+
+.info-paragraphs h2 {
     margin-bottom: 0.75rem;
     font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.info-paragraphs p {
+    margin-bottom: 1.5rem;
 }
 
 /* #endregion */
@@ -400,6 +415,12 @@ img {
 
 /* #endregion */
 
+
+/* #region PAGES FROM FOOTER */
+
+.footer-pages {
+    margin-bottom: 15rem;
+}
 
 /* #region DESKTOP */
 
