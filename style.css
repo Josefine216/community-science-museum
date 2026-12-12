@@ -230,13 +230,13 @@ img {
 .exhibitions h2 {
     padding: 0 2rem;
     margin-bottom: 1.5rem;
-    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-size: clamp(1.6rem, 3vw, 2rem);
     text-align: center;
 }
 
 .exhibitions h1 {
-    padding: 0 2rem;
-    margin-bottom: 1.5rem;
+    padding: 0.75rem;
+    margin-bottom: 3rem;
     font-size: clamp(1.9rem, 3vw, 2.5rem);
     text-align: center;
 }
@@ -276,6 +276,13 @@ img {
 .section-cta {
     padding: 2.5rem 2rem 0;
     text-align: center;
+}
+
+.headline {
+    background-color: #5A0752;
+    color: white;
+    padding-bottom: 0.75rem;
+    padding-top: 0.75rem;
 }
 
 /* #endregion */
@@ -390,6 +397,10 @@ img {
     padding: 3rem 2rem;
 }
 
+.footer-pages {
+    margin-bottom: 15rem;
+}
+
 .footer-container {
     max-width: 75rem;
     margin: 0 auto;
@@ -429,9 +440,7 @@ img {
 
 /* #region PAGES FROM FOOTER */
 
-.footer-pages {
-    margin-bottom: 15rem;
-}
+
 
 /* #region DESKTOP */
 
