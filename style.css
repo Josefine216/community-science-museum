@@ -324,7 +324,7 @@ img {
     margin: 0 auto;
 }
 
-.special-events h2 {
+.special-events h1 {
     margin-bottom: 2rem;
     font-size: clamp(1.75rem, 3vw, 2.5rem);
     text-align: center;
