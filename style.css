@@ -157,6 +157,7 @@ body {
     border-radius: 3rem;  
 }
 
+
 .hero-text h1 {
     font-size: clamp(2rem, 1rem + 4vw, 4rem);
     line-height: 1.1;
