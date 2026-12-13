@@ -149,13 +149,16 @@ body {
     align-self: center;
     justify-self: end;
     z-index: 1;
-    color:white;
+    color:#FFAA00;
     text-align: left;
     margin-right: 10%;
+    background-color: #1A1A1A;
+    padding: 1rem 1.5rem;
+    border-radius: 3rem;  
 }
 
 .hero-text h1 {
-    font-size: clamp(2rem, 1rem + 4vw, 4.5rem);
+    font-size: clamp(2rem, 1rem + 4vw, 4rem);
     line-height: 1.1;
 }
 
@@ -325,6 +328,12 @@ img {
 }
 
 .special-events h1 {
+    margin-bottom: 2rem;
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    text-align: center;
+}
+
+.special-events h2 {
     margin-bottom: 2rem;
     font-size: clamp(1.75rem, 3vw, 2.5rem);
     text-align: center;
